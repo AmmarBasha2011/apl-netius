@@ -1,20 +1,20 @@
 {
-  "name": "netius",
-  "package": "netius",
-  "version": "1.0.0",
-  "title": "مكتبة netius — مكتبة netius للغة APL للغة APL",
-  "description": "مكتبة netius للغة APL. كلمات عربية للغة APL تلف حزمة netius.",
-  "entry": "netius_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "netius"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "netius"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-netius"
+ "name": "netius",
+ "package": "netius",
+ "version": "1.0.0",
+ "title": "مكتبة netius للغة APL",
+ "description": "مكتبة netius للغة APL. كلمات عربية للغة APL تلف حزمة netius.",
+ "entry": "netius_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "netius"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "netius"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-netius"
 }
